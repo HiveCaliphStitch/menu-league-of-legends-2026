@@ -1,0 +1,8 @@
+# h4xr-fff167
+vendor/
+*.log
+*.exe
+composer.lock
+Thumbs.db
+*.tsbuildinfo
+# vu2h-67c2
